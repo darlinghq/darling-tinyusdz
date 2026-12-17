@@ -9,6 +9,7 @@
 # TINYUSDZ_CXX_SOURCES     C++ sources
 # TINYUSDZ_INCLUDE_DIRS    include directories
 # TINYUSDZ_DEFINITIONS     preprocessor definitions
+# TINYUSDZ_CXX_FORCED_INCLUDE  a header every C++ file needs first: upstream gets it from a precompiled header
 
 set(_tinyusdz_root "${CMAKE_CURRENT_LIST_DIR}/..")
 
@@ -169,5 +170,7 @@ set(TINYUSDZ_INCLUDE_DIRS
 set(TINYUSDZ_DEFINITIONS
 	LIGHTUSD_NEXT_PIPELINE_PCP_COMPOSE
 )
+
+set(TINYUSDZ_CXX_FORCED_INCLUDE ${_tinyusdz_root}/src/next/pch.hh)
 
 unset(_tinyusdz_root)
