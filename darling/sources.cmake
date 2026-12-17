@@ -169,6 +169,8 @@ set(TINYUSDZ_INCLUDE_DIRS
 
 set(TINYUSDZ_DEFINITIONS
 	LIGHTUSD_NEXT_PIPELINE_PCP_COMPOSE
+	# no runtime CPU dispatch: Darling's compiler runtime has no __cpu_model
+	LIGHTUSD_DISABLE_SIMD
 )
 
 set(TINYUSDZ_CXX_FORCED_INCLUDE ${_tinyusdz_root}/src/next/pch.hh)
